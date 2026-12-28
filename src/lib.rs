@@ -3,4 +3,5 @@
 pub mod drag_export;
 pub mod file_safety;
 pub mod gallery;
+pub mod incremental;
 pub mod rename_ui;
