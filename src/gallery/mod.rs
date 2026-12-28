@@ -147,6 +147,13 @@ impl GalleryState {
         &self.selected
     }
 
+    pub fn selected_items(&self) -> Vec<&MediaItem> {
+        self.items
+            .iter()
+            .filter(|item| self.selected.contains(&item.id))
+            .collect()
+    }
+
     fn filtered_sorted_items(&self) -> Vec<&MediaItem> {
         let q = self.filter.query.trim().to_lowercase();
         let mut out: Vec<&MediaItem> = self
