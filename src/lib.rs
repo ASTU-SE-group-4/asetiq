@@ -1,5 +1,6 @@
 //! Asetiq core library.
 
+pub mod backup_ui;
 pub mod drag_export;
 pub mod file_safety;
 pub mod gallery;
