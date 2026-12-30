@@ -8,3 +8,4 @@ pub mod gallery;
 pub mod incremental;
 pub mod near_duplicates;
 pub mod rename_ui;
+pub mod thumbnail_cache;
