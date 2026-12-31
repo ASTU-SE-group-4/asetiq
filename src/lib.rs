@@ -7,6 +7,7 @@ pub mod face_detection;
 pub mod face_grouping;
 pub mod file_safety;
 pub mod gallery;
+pub mod image_analysis;
 pub mod incremental;
 pub mod near_duplicates;
 pub mod progress;
