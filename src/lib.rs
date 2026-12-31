@@ -7,6 +7,7 @@ pub mod face_grouping;
 pub mod file_safety;
 pub mod gallery;
 pub mod incremental;
+pub mod library_ui;
 pub mod near_duplicates;
 pub mod progress;
 pub mod rename_ui;
