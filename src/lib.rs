@@ -3,6 +3,7 @@
 pub mod backup_ui;
 pub mod drag_export;
 pub mod exact_duplicates;
+pub mod face_detection;
 pub mod face_grouping;
 pub mod file_safety;
 pub mod gallery;
