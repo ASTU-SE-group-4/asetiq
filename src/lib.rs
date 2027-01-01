@@ -10,6 +10,7 @@ pub mod file_safety;
 pub mod gallery;
 pub mod image_analysis;
 pub mod incremental;
+pub mod monitored_folders_ui;
 pub mod near_duplicates;
 pub mod progress;
 pub mod queue_ui;
