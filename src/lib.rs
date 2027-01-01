@@ -12,5 +12,6 @@ pub mod image_analysis;
 pub mod incremental;
 pub mod near_duplicates;
 pub mod progress;
+pub mod queue_ui;
 pub mod rename_ui;
 pub mod thumbnail_cache;
